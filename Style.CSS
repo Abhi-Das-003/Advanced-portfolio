@@ -1,0 +1,42 @@
+body, html { margin: 0; padding: 0; }
+.parallax-section {
+  height: 100vh;
+  background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 48px;
+  font-family: sans-serif;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px #222;
+}
+.content-section {
+  background: #f1f1f1;
+  padding: 60px 0;
+}
+.project-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,.13);
+  margin: 30px auto;
+  max-width: 600px;
+  transition: transform .3s, box-shadow .3s;
+  padding: 30px;
+}
+.project-card:hover {
+  transform: translateY(-10px) scale(1.04);
+  box-shadow: 0 20px 40px rgba(0,0,0,.18);
+}
+.section-title {
+  text-align: center;
+  margin-top: 0;
+  font-size: 42px;
+  font-family: Arial, sans-serif;
+  color: #2b2739;
+}
